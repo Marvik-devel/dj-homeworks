@@ -15,7 +15,9 @@ Including another URLconf
 """
 
 from django.urls import path
+from recipes.views import omlet
 
 urlpatterns = [
+    path('omlet', omlet)
     # здесь зарегистрируйте вашу view-функцию
 ]
